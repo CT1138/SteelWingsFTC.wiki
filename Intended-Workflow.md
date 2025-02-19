@@ -6,7 +6,7 @@
 
 ## Example Objective as a getter method:
     
-```
+```java
 public final Objective foWave(double mdArmPower) {
         // Build Tasks Array
         Task[] miTasks = {
