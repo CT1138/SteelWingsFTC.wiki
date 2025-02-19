@@ -5,6 +5,7 @@
 * `DcMotor[] aiMotors`: Array of DcMotors
 * `Servo[] aiServos`: Array of Servos
 * `Task[] aiTasks`: Array of Tasks to assemble the sequence
+
 **You can put in as many or as little DcMotors / Servos as long as the number of entries in each array is proportional to the number of positions the tasks have been programmed for**
 
 # Public Methods
