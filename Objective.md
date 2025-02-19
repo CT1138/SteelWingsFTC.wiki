@@ -1,0 +1,21 @@
+# The Objective class acts as a holder for an array of Task classes to be used as a sequence.
+
+# Constructor
+`public Objective(DcMotor[] aiMotors, Servo[] aiServos, Task[] aiTasks)`
+* DcMotor[] aiMotors: Array of DcMotors
+* Servo[] aiServos: Array of Servos
+* Task[] aiTasks: Array of Tasks to assemble the sequence
+**You can put in as many or as little DcMotors / Servos as long as the number of entries in each array is proportional to the number of positions the tasks have been programmed for**
+
+# Public Methods
+## `public void run(ElapsedTime runtime, boolean abFloor`)
+Runs the array of Tasks given in the constructor. The order of execution will be from the first element of the array to the last.
+* `ElapsedTime runtime`: ElapsedTime object used to handle timings between tasks
+* `boolean abFloor`: this is currently special to our 2024 design, it is the value of a touch sensor that checks if the Arm extension has reached its lowest position. If true, it will stop further lower movement of "Arm_Extend"
+
+## `public void stop()`
+Stops the current sequence.
+
+# Private Methods
+## `public boolean isBusy(Task mtTask)`
+Checks if all the motors have reached their target positions, returns FALSE if true, returns TRUE if false.
