@@ -16,6 +16,20 @@ Tasks[] miTasks = {
 Objective foGrabFromWall = new Objective(miMotors, miServos, miTasks);
 ```
 
+# Writing an objective as a Getter Method
+```java
+public final Objective foGrabFromLowerRung(double mdArmPower) {
+    Task[] miTasks = {
+        new Task("Get into Position", new double[]{0.0}, new int[]{0, miElbowForward, 0}, mdArmPower, 0),
+        new Task("Grab", new double[]{1.0}, new int[]{-1, -1, -1}, mdArmPower, 1),
+        new Task("Raise While Holding it", new double[]{1.0}, new int[]{200, -1, -1}, mdArmPower, 0),
+        new Task("Return to Zero", new double[]{1.0}, new int[]{0, 0, 0}, mdArmPower, 0)
+    };
+
+    return new Objective(miMotors, miServos, miTasks);
+}
+```
+
 # Public Methods
 ## `public void run(ElapsedTime runtime, boolean abFloor`)
 Runs the array of Tasks given in the constructor. The order of execution will be from the first element of the array to the last.
