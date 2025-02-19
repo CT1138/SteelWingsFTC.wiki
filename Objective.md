@@ -8,6 +8,14 @@
 
 **You can put in as many or as little DcMotors / Servos as long as the number of entries in each array is proportional to the number of positions the tasks have been programmed for**
 
+# Example Instantiation
+```java
+Tasks[] miTasks = {
+// tasks here......
+}
+Objective foGrabFromWall = new Objective(miMotors, miServos, miTasks);
+```
+
 # Public Methods
 ## `public void run(ElapsedTime runtime, boolean abFloor`)
 Runs the array of Tasks given in the constructor. The order of execution will be from the first element of the array to the last.
