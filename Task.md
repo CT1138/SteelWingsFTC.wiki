@@ -8,6 +8,23 @@
 * `double adMotorPower`: The power to run all the motors at
 * `int aiWaitFor`: Number of seconds to wait until proceeding to the task after this.
 
+**Positions can be set to -1 to skip updating the motor/servo that turn**
+
+# Example Instantiation
+```java
+Task miTask = new Task("Get into Position", new double[]{0.0}, new int[]{0, 700, -}, 1.0, 0);
+```
+
+# Making an array of Tasks
+```java
+Task[] miTasks = {
+    new Task("Get into Position", new double[]{0.0}, new int[]{0, miElbowForward, 0}, mdArmPower, 0),
+    new Task("Grab", new double[]{1.0}, new int[]{-1, -1, -1}, mdArmPower, 1),
+    new Task("Raise While Holding it", new double[]{1.0}, new int[]{200, -1, -1}, mdArmPower, 0),
+    new Task("Return to Zero", new double[]{1.0}, new int[]{0, 0, 0}, mdArmPower, 0)
+};
+```
+
 # Public Methods
 ## `public String name()`
 Returns the name of the task
