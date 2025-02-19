@@ -1,0 +1,1 @@
+Welcome to the SteelWingsFTC wiki! Custom classes will be documented here for reference to be used by future Steel Wings teams, my goal is to make this codebase versatile and adjustable for every future FTC season.
