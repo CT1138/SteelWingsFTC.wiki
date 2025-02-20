@@ -1,12 +1,21 @@
-## **Welcome to the SteelWingsFTC wiki! Custom classes will be documented here for reference to be used by future Steel Wings teams, my goal is to make this codebase versatile and adjustable for every future FTC season.**
+# **Welcome to the SteelWingsFTC wiki!**
+Custom classes and things to know for new programmers will be documented here for reference to be used by future Steel Wings teams.
 
-[Intended Workflow](https://github.com/CT1138/SteelWingsFTC/wiki/Intended-Workflow)
+**See the [Intended Workflow](https://github.com/CT1138/SteelWingsFTC/wiki/Intended-Workflow) here.**
 
-### Custom Classes:
-* [Objective](https://github.com/CT1138/SteelWingsFTC/wiki/Objective)
-* [Task](https://github.com/CT1138/SteelWingsFTC/wiki/Task)
+## Custom Classes:
+### Objective/Task System
+* [org.firstinspires.ftc.teamcode.core.Objective](https://github.com/CT1138/SteelWingsFTC/wiki/Objective)
+* [org.firstinspires.ftc.teamcode.core.Task](https://github.com/CT1138/SteelWingsFTC/wiki/Task)
 
-### Things to learn about Java
+
+### Utilities
+* [org.firstinspires.ftc.teamcode.util.MathUtilities](https://github.com/CT1138/SteelWingsFTC/wiki/MathUtilities)
+* [org.firstinspires.ftc.teamcode.util.ConfigManager](https://github.com/CT1138/SteelWingsFTC/wiki/ConfigManager)
+* [org.firstinspires.ftc.teamcode.util.Mecanum](https://github.com/CT1138/SteelWingsFTC/wiki/Mecanum)
+
+
+## Things to learn about Java
 * [Java](https://www.w3schools.com/java/)
 * [Syntax](https://www.w3schools.com/java/java_syntax.asp)
 * [Variables](https://www.w3schools.com/java/java_variables.asp)
