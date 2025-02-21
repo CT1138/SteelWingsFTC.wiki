@@ -1,4 +1,6 @@
-1. Make your **TeleOP/Auton Class**
+# For TeleOPs:
+
+1. Make your **TeleOP** Class
 2. Make a **data class** to hold your Objectives (see `package org.firstinspires.ftc.teamcode.clubFair` for example)
 3. Write all your **Objectives** as [Getter Methods](https://www.w3schools.com/java/java_encapsulation.asp)
 4. Include your **data class** in your **TeleOP Class**
@@ -25,3 +27,9 @@ public final Objective foWave(double mdArmPower) {
         return new Objective(miMotors, miServos, miTasks);
 }
 ```
+
+# For Autons:
+1. Make your Autonomous class, it is recommended that it extends LinearOpMode
+2. Use or make a data class for your tasks and objectives like you would with your TeleOP
+3. Create a `SelfDriver` object in your auton and configure it accordingly.
+4. Write a linear sequence using a mix of SelfDriver methods and Objectives to build your larger program.
