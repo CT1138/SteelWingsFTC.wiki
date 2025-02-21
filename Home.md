@@ -4,7 +4,8 @@ Custom classes and things to know for new programmers will be documented here fo
 **See the [Intended Workflow](https://github.com/CT1138/SteelWingsFTC/wiki/Intended-Workflow) here.**
 
 ## Custom Classes:
-### Objective/Task System
+### Core
+* [org.firstinspires.ftc.teamcode.core.SelfDriver](https://github.com/CT1138/SteelWingsFTC/wiki/SelfDriver)
 * [org.firstinspires.ftc.teamcode.core.Objective](https://github.com/CT1138/SteelWingsFTC/wiki/Objective)
 * [org.firstinspires.ftc.teamcode.core.Task](https://github.com/CT1138/SteelWingsFTC/wiki/Task)
 
