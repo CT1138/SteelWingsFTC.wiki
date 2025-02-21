@@ -17,7 +17,7 @@ Task miTask = new Task("Get into Position", new double[]{0.0}, new int[]{0, 700,
 
 # Making an array of Tasks
 ```java
-Task[] miTasks = {
+Task[] moTasks = {
     new Task("Get into Position", new double[]{0.0}, new int[]{0, miElbowForward, 0}, mdArmPower, 0),
     new Task("Grab", new double[]{1.0}, new int[]{-1, -1, -1}, mdArmPower, 1),
     new Task("Raise While Holding it", new double[]{1.0}, new int[]{200, -1, -1}, mdArmPower, 0),
@@ -26,20 +26,26 @@ Task[] miTasks = {
 ```
 
 # Public Methods
+## `public void run(DcMotor[] aoMotors, Servo[] aoServos, boolean abFloor)`
+Method to execute a singular task. Intended for use in LinearOpModes where it is less necessary to have the Objective class for handling sequential execution
+* `DcMotor[] aoMotors`: An array of motors your sequence of tasks will use. This can use as many or as few motors you want, depending on what you need this taskto do.
+* `Servo[] aoServos`: An array of servos your sequence of tasks will use. This can use as many or as few motors you want, depending on what you need this task to do.
+* `boolean abFloor`: boolean representing the touch sensor that checks if Arm_Extend has bottomed out
+
 ## `public String name()`
 Returns the name of the task
 
 ## `public final double[] servoPositions()`
 Returns the array of servoPositions
 
-## `public final double servoPosition(int miIndex)`
-Returns the servoPosition specified by `miIndex`
+## `public final double servoPosition(int aiIndex)`
+Returns the servoPosition specified by `aiIndex`
 
 ## `public final int[] motorPositions()`
 Returns the array of motorPositions
 
-## `public final int motorPositions(int miIndex)`
-Returns the motorPosition specified by `miIndex`
+## `public final int motorPositions(int aiIndex)`
+Returns the motorPosition specified by `aiIndex`
 
 ## `public final double motorPower()`
 Returns the set motor power
