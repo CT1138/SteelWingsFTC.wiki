@@ -8,6 +8,7 @@
 * [MathUtilities](https://github.com/CT1138/SteelWingsFTC/wiki/MathUtilities)
 * [ConfigManager](https://github.com/CT1138/SteelWingsFTC/wiki/ConfigManager)
 * [Mecanum](https://github.com/CT1138/SteelWingsFTC/wiki/Mecanum)
+* [CSVManager](https://github.com/CT1138/SteelWingsFTC/wiki/ConfigManager/)
 
 ## Things to learn about Java
 * [Java](https://www.w3schools.com/java/)
