@@ -11,9 +11,10 @@ Custom classes and things to know for new programmers will be documented here fo
 
 
 ### Utilities
-* [org.firstinspires.ftc.teamcode.util.MathUtilities](https://github.com/CT1138/SteelWingsFTC/wiki/MathUtilities)
-* [org.firstinspires.ftc.teamcode.util.ConfigManager](https://github.com/CT1138/SteelWingsFTC/wiki/ConfigManager)
-* [org.firstinspires.ftc.teamcode.util.Mecanum](https://github.com/CT1138/SteelWingsFTC/wiki/Mecanum)
+* [org.firstinspires.ftc.teamcode.core.util.MathUtilities](https://github.com/CT1138/SteelWingsFTC/wiki/MathUtilities)
+* [org.firstinspires.ftc.teamcode.core.util.ConfigManager](https://github.com/CT1138/SteelWingsFTC/wiki/ConfigManager)
+* [org.firstinspires.ftc.teamcode.core.util.Mecanum](https://github.com/CT1138/SteelWingsFTC/wiki/Mecanum)
+* [org.firstinspires.ftc.teamcode.core.util.CSVManager](https://github.com/CT1138/SteelWingsFTC/wiki/CSVManager/)
 
 
 ## Things to learn about Java
